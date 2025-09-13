@@ -40,4 +40,7 @@ La documentación detallada se encuentra en la **Wiki** de este repositorio:
 
 ---
 
+## Enlace al video de justificación
+https://youtu.be/oMhoVxymYjc?si=Na-odHO9hE5FE_t0
+
 ✍️ **Nota:** Este repositorio fue creado únicamente para la entrega del **Parcial 1**.
